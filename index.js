@@ -1,1 +1,7 @@
-console.log("Hello from Test-Project1!");
+function getGreeting(name) {
+	return `Hello, ${name}!`;
+}
+
+module.exports = { getGreeting };
+
+console.log(getGreeting("Test-Project1"));
